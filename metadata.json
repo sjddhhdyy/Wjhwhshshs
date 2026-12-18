@@ -1,0 +1,6 @@
+{
+  "name": "نَبض M3U - مشغل قنوات وفيديوهات IPTV",
+  "description": "تطبيق ويب وتطبيق أندرويد مثبت (PWA) لتشغيل قوائم M3U وروابط البث المباشر M3U8 وفيديوهات HLS بجودة عالية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
